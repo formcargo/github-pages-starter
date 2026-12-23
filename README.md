@@ -6,16 +6,16 @@ A Jekyll site with a contact form that works on GitHub Pages. GitHub Pages only 
 
 ## Make it yours
 
-1. Press **Use this template**, then **Create a new repository**.
+1. Press **Use this template**, then **Create a new repository**. Keep it public: GitHub Free publishes Pages from public repositories only.
 2. [Create a free form](https://formcargo.com/login) and copy its address from the Setup tab.
 3. In your new repository, open `_config.yml` and paste the address as `formcargo_form`.
-4. In **Settings > Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`.
+4. In **Settings > Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`, and press **Save**.
 
-Your site is live a minute or two later. Send the form once: the message shows up in your FormCargo inbox.
+Your site is live a minute or two later. Send the form once: the message shows up in Your Inbox in FormCargo.
 
 ## Add the form to a site you already have
 
-Copy [`_includes/contact-form.html`](_includes/contact-form.html) into your site's `_includes` folder, add `formcargo_form` to your `_config.yml`, and put this on any page:
+Copy [`_includes/contact-form.html`](_includes/contact-form.html) into your site's `_includes` folder, add `formcargo_form` to your `_config.yml`, and put this on any page. An `.html` page also needs two lines of `---` at its very top, or Jekyll shows the tag as text.
 
 ```liquid
 {% include contact-form.html %}
@@ -29,7 +29,7 @@ Not using Jekyll? Paste the same form into your HTML and put your address in its
 
 - **The address isn't a secret.** It can only receive submissions, never read them, so a public repository is fine.
 - **The script is optional.** It keeps visitors on your page. Without it, the spam check runs on a short "Sending…" page.
-- **Only your site can send.** In the form's Security tab, turn on Allowed websites and add `https://your-name.github.io`.
-- **More fields?** Add any input with a `name`. It shows up in your inbox under that name.
+- **Only your site can send.** In the form's Security tab, turn on Allowed websites and add `https://your-name.github.io`. On your own domain, also turn on **Enforce HTTPS** in **Settings > Pages**.
+- **More fields?** Add any input with a `name`. It shows up in Your Inbox under that name.
 
 MIT licensed.
