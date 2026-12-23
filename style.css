@@ -24,6 +24,11 @@ p {
   color: var(--muted);
 }
 
+/* The line that says a message couldn't be sent. */
+[data-formcargo-status][data-kind="error"] {
+  color: light-dark(#b91c1c, #f87171);
+}
+
 :focus-visible {
   outline: 2px solid #3b82f6;
   outline-offset: 2px;
