@@ -1,5 +1,5 @@
-title: Your site
-# Your form's address, from its Setup tab in FormCargo.
-formcargo_form: "https://in.formcargo.com/YOUR_FORM_ID"
+title: FormCargo starter
+# The live demo's own form. In your copy, use your own address.
+formcargo_form: "https://in.formcargo.com/370a71204e3847e63d8075fe56e42710"
 
 exclude: [README.md, LICENSE]
