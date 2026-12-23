@@ -1,0 +1,5 @@
+title: Your site
+# Your form's address, from its Setup tab in FormCargo.
+formcargo_form: "https://in.formcargo.com/YOUR_FORM_ID"
+
+exclude: [README.md, LICENSE]
